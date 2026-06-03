@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-community
+langchain-openai
+langgraph
+snowflake-connector-python
+sqlalchemy
+python-dotenv
+snowflake-sqlalchemy
